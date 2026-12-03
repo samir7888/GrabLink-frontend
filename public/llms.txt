@@ -1,0 +1,14 @@
+# Linkgrab
+> Free online video downloader. Paste a link from YouTube, Reddit, TikTok, Instagram, X, Facebook, Vimeo and 1,000+ other sites, choose a quality, and download MP4 or MP3. No sign-up. Files are streamed to the user's browser and never stored on the server.
+
+## Key facts
+- Cost: free. Account: not required.
+- Output: MP4 video in available qualities (up to the original's resolution), MP3 audio.
+- Limits: private, login-only or deleted content cannot be downloaded.
+- Use only for content you own or have permission to save.
+
+## Pages
+- https://yourdomain.com/ : main tool
+- https://yourdomain.com/youtube-downloader : YouTube
+- https://yourdomain.com/reddit-video-downloader : Reddit
+- https://yourdomain.com/legal : copyright and takedowns
